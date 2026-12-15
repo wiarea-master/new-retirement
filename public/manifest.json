@@ -1,0 +1,17 @@
+{
+  "name": "정년연장 · 안식년 시뮬레이터",
+  "short_name": "정년시뮬레이터",
+  "description": "생년월 기반 정년연장·안식년 3가지 시나리오·의무재고용·실업급여 월단위 계산기",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

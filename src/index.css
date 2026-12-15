@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
+      Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic',
+      sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 첨부 차트와 동일한 시인성 높은 빨간 대각선 빗금(크레바스 소득공백) 패턴 */
+.bg-crevasse-hatch {
+  background-color: #fff1f2;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(244, 63, 94, 0.14) 0px,
+    rgba(244, 63, 94, 0.14) 4px,
+    transparent 4px,
+    transparent 9px
+  );
+}
+
+/* 안식년 구간을 한눈에 구분하는 부드러운 바이올렛 스트라이프 */
+.bg-sabbatical-pattern {
+  background-color: #7c3aed;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.14) 0px,
+    rgba(255, 255, 255, 0.14) 3px,
+    transparent 3px,
+    transparent 8px
+  );
+}
+
+/* 실업급여 + 국민연금 동시 수령 구간(1972년생 이후) */
+.bg-overlap-pattern {
+  background-color: #059669;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(250, 204, 21, 0.25) 0px,
+    rgba(250, 204, 21, 0.25) 4px,
+    transparent 4px,
+    transparent 9px
+  );
+}
+
+/* 모바일 가로 스크롤바 숨김 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
